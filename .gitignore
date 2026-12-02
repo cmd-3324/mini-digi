@@ -8,3 +8,6 @@ mini_digi_backup.sql
 mini_digi_backup.sql
 .mypy_cache
 infra/
+AGENTS.md
+CLAUDE.md
+.claude/
